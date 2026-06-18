@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Configuración local del editor / harness (no es parte del proyecto)
+.claude/
+
+# Logs y temporales
+*.log
